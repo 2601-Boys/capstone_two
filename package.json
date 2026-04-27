@@ -1,0 +1,17 @@
+{
+  "name": "2601_capstone_two",
+  "version": "1.0.0",
+  "description": "A demo capstone to show how to use github as a functioning development team.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chalk": "^5.6.2",
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  }
+}
